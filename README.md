@@ -2,7 +2,7 @@
 
 # Awesome Utrecht University with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,999 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,673 | 🐛 102 | 📅 2026-09-02
 
 A curated list of awesome research code, software, manuals, and more on Git, developed by [**Utrecht University**](https://uu.nl) researchers, students, and employees. The list can be your starting point to find interesting UU projects, and get inpired and learn from other projects. Is your project also "awesome"? Add it to this list (see [Contributing](CONTRIBUTING.md)).
 
@@ -55,12 +55,12 @@ A curated list of awesome research code, software, manuals, and more on Git, dev
 
 *Software developed by researchers and employees of Utrecht University. The software in this list is installable and can be used in new or existing research projects or courses.*
 
-* [asreview](https://github.com/asreview/asreview) ⭐ 1,079 | 🐛 134 | 🌐 Python | 📅 2026-11-23 - Active learning for systematic reviews
+* [asreview](https://github.com/asreview/asreview) ⭐ 1,081 | 🐛 134 | 🌐 Python | 📅 2026-12-01 - Active learning for systematic reviews
 * [recordlinkage](https://github.com/J535D165/recordlinkage) ⭐ 1,065 | 🐛 64 | 🌐 Python | 📅 2024-02-21 - A toolkit for record linkage and duplicate detection in Python
-* [mice](https://github.com/amices/mice) ⭐ 522 | 🐛 24 | 🌐 R | 📅 2026-11-29 - Multivariate Imputation by Chained Equations
-  * [ggmice](https://github.com/amices/ggmice) ⭐ 35 | 🐛 61 | 🌐 R | 📅 2026-11-16 - Visualize incomplete and imputed data with the R package `ggmice`
-* [pdb-tools](https://github.com/haddocking/pdb-tools) ⭐ 463 | 🐛 5 | 🌐 Python | 📅 2026-11-13 - A dependency-free cross-platform swiss army knife for PDB files.
-* [parcels](https://github.com/OceanParcels/parcels) ⭐ 375 | 🐛 64 | 🌐 Python | 📅 2026-11-26 - Main code for Parcels (Probably A Really Computationally Efficient Lagrangian Simulator)
+* [mice](https://github.com/amices/mice) ⭐ 522 | 🐛 24 | 🌐 R | 📅 2026-11-30 - Multivariate Imputation by Chained Equations
+  * [ggmice](https://github.com/amices/ggmice) ⭐ 35 | 🐛 62 | 🌐 R | 📅 2026-11-16 - Visualize incomplete and imputed data with the R package `ggmice`
+* [pdb-tools](https://github.com/haddocking/pdb-tools) ⭐ 463 | 🐛 6 | 🌐 Python | 📅 2026-11-13 - A dependency-free cross-platform swiss army knife for PDB files.
+* [parcels](https://github.com/OceanParcels/parcels) ⭐ 375 | 🐛 67 | 🌐 Python | 📅 2026-12-01 - Main code for Parcels (Probably A Really Computationally Efficient Lagrangian Simulator)
 * [PCRaster](https://github.com/pcraster/pcraster) ⭐ 101 | 🐛 79 | 🌐 C++ | 📅 2026-11-27 - Environmental modeling software
 * [Ricgraph](https://github.com/UtrechtUniversity/ricgraph) ⭐ 34 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - With Ricgraph, you can create a graph from research information that is stored in various source systems. You can explore this graph and discover relations you were not aware of. For code, extensive documentation and videos follow the link.
 * [Stitch](https://github.com/snijderlab/stitch) ⭐ 33 | 🐛 22 | 🌐 C# | 📅 2024-10-15 - A program for de novo sequencing of antibodies/proteins based on massspectrometry data.
@@ -87,7 +87,7 @@ A curated list of awesome research code, software, manuals, and more on Git, dev
 
 *Tools for research project management, data management, software management, and lab tools.*
 
-* [worcs](https://github.com/cjvanlissa/worcs) ⭐ 90 | 🐛 40 | 🌐 HTML | 📅 2026-10-07 - Rstudio project template and convenience functions for the Workflow for Open Reproducible Code in Science (WORCS)
+* [worcs](https://github.com/cjvanlissa/worcs) ⭐ 91 | 🐛 40 | 🌐 HTML | 📅 2026-10-07 - Rstudio project template and convenience functions for the Workflow for Open Reproducible Code in Science (WORCS)
 * [UU-dissertation-template](https://github.com/UtrechtUniversity/UU-dissertation-template) ⭐ 23 | 🐛 5 | 🌐 TeX | 📅 2025-07-31 - a Utrecht University dissertation template for LaTeX.
 * [uu-quarto-presentation-template](https://github.com/UtrechtUniversity/uu-quarto-presentation-template) ⭐ 13 | 🐛 1 | 🌐 SCSS | 📅 2026-10-06 - a Utrecht University template for presentations using Quarto.
 * [beamer-uu](https://github.com/joszuijderwijk/beamer-uu) ⭐ 8 | 🐛 0 | 🌐 TeX | 📅 2026-05-14 - a Utrecht University template for presentations using LaTeX beamer.
@@ -98,7 +98,7 @@ A curated list of awesome research code, software, manuals, and more on Git, dev
 *Open teaching materials are guidelines, tutorials or any other educational material. Where to discover further resources relevant for UU research like books, podcasts, additional websites and newsletters.*
 
 * [workshop-introduction-to-R-and-data](https://github.com/UtrechtUniversity/workshop-introduction-to-R-and-data) ⭐ 37 | 🐛 5 | 🌐 HTML | 📅 2026-05-18 - Material for the workshop 'Introduction to R & data' by [RDM Support](https://www.uu.nl/en/research/research-data-management)
-* [Virtual Ship](https://github.com/OceanParcels/virtualship) ⭐ 14 | 🐛 20 | 🌐 Python | 📅 2026-11-27 - a simulator allowing students to plan and conduct a virtual research expedition, receiving measurements as if they were coming from actual oceanographic instruments
+* [Virtual Ship](https://github.com/OceanParcels/virtualship) ⭐ 14 | 🐛 19 | 🌐 Python | 📅 2026-11-30 - a simulator allowing students to plan and conduct a virtual research expedition, receiving measurements as if they were coming from actual oceanographic instruments
 * [Textbook on Quantitative Methods and Statistics](https://github.com/hugoquene/QMS-EN) ⭐ 9 | 🐛 2 | 🌐 TeX | 📅 2026-03-20 Textbook on Quantitative Methods and Statistics aimed at humanities researchers and students [(English version, EN)](https://hugoquene.github.io/QMS-EN/) [(Dutch version, NL)](https://hugoquene.github.io/KMS-NL/)
 * [ShinyEducation](https://github.com/UtrechtUniversity/ShinyEducation) ⭐ 3 | 🐛 0 | 🌐 CSS | 📅 2023-06-15 The 'ShinyEducation' project at Utrecht University's Department of Methodology & Statistics uses interactive Shiny applications to explain statistical concepts. Applications cover topics like ANOVA, ANCOVA, t-tests, and correlation. This hands-on approach promotes immersive learning. Explore more [here](https://utrechtuniversity.github.io/ShinyEducation/).
 * [DarwinCAT](https://github.com/MindTheGap-ERC/DarwinCAT) ⭐ 2 | 🐛 0 | 🌐 R | 📅 2025-03-03 A Shiny web application to experiment and visualize how evolution is distorted by the geological record. Useful in teaching palaeobiology and evolutionary biology. Developed and used in courses at the Department of Earth Sciences, Utrecht University.
@@ -122,7 +122,7 @@ Do you know about a project that should be in the Awesome Utrecht University lis
 
 ### What is an Awesome list?
 
-"Awesome lists" are curated lists of awesome stuff. The lists are very popular in the field of open source development (see <https://github.com/sindresorhus/awesome> ⭐ 544,999 | 🐛 103 | 📅 2026-09-02). Read ["The awesome manifesto"](https://github.com/sindresorhus/awesome/blob/main/awesome.md) ⭐ 544,999 | 🐛 103 | 📅 2026-09-02 for more information about awesome lists.
+"Awesome lists" are curated lists of awesome stuff. The lists are very popular in the field of open source development (see <https://github.com/sindresorhus/awesome> ⭐ 545,673 | 🐛 102 | 📅 2026-09-02). Read ["The awesome manifesto"](https://github.com/sindresorhus/awesome/blob/main/awesome.md) ⭐ 545,673 | 🐛 102 | 📅 2026-09-02 for more information about awesome lists.
 
 ### Initial project collection
 
@@ -150,4 +150,4 @@ Are you a Utrecht University researcher looking for support on making your resea
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
